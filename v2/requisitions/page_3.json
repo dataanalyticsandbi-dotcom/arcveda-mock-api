@@ -1,0 +1,84 @@
+{
+  "page": 3,
+  "pageSize": 10,
+  "totalPages": 3,
+  "totalRecords": 25,
+  "data": [
+    {
+      "requisitionId": "REQ-2021",
+      "title": "Account Manager",
+      "department": {
+        "deptId": 70,
+        "name": "Sales & Pre-Sales"
+      },
+      "location": "Gurugram",
+      "grade": "G3",
+      "openings": 2,
+      "status": "On Hold",
+      "hiringManagerEmpId": 1008,
+      "openedOn": "2026-08-20",
+      "lastUpdated": "2026-09-11T13:35:10Z"
+    },
+    {
+      "requisitionId": "REQ-2022",
+      "title": "Delivery Lead",
+      "department": {
+        "deptId": 80,
+        "name": "Delivery Management"
+      },
+      "location": "Hyderabad",
+      "grade": "G2",
+      "openings": 1,
+      "status": "Open",
+      "hiringManagerEmpId": 1048,
+      "openedOn": "2026-09-29",
+      "lastUpdated": "2026-11-01T10:23:57Z"
+    },
+    {
+      "requisitionId": "REQ-2023",
+      "title": ".NET Developer",
+      "department": {
+        "deptId": 50,
+        "name": "Application Development"
+      },
+      "location": "Gurugram",
+      "grade": "G1",
+      "openings": 1,
+      "status": "Filled",
+      "hiringManagerEmpId": 1034,
+      "openedOn": "2026-10-01",
+      "lastUpdated": "2026-11-05T06:56:39Z"
+    },
+    {
+      "requisitionId": "REQ-2024",
+      "title": "Data Engineer",
+      "department": {
+        "deptId": 30,
+        "name": "Data & Analytics"
+      },
+      "location": "Gurugram",
+      "grade": "G3",
+      "openings": 1,
+      "status": "Open",
+      "hiringManagerEmpId": 1045,
+      "openedOn": "2026-10-28",
+      "lastUpdated": "2026-11-22T12:26:33Z"
+    },
+    {
+      "requisitionId": "REQ-2025",
+      "title": "QA Engineer",
+      "department": {
+        "deptId": 60,
+        "name": "Quality Assurance"
+      },
+      "location": "Gurugram",
+      "grade": "G5",
+      "openings": 3,
+      "status": "Open",
+      "hiringManagerEmpId": 1022,
+      "openedOn": "2026-11-25",
+      "lastUpdated": "2026-12-10T14:45:15Z"
+    }
+  ],
+  "next": null
+}

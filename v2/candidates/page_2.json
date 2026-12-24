@@ -1,0 +1,565 @@
+{
+  "page": 2,
+  "pageSize": 20,
+  "totalPages": 4,
+  "totalRecords": 70,
+  "data": [
+    {
+      "candidateId": "CAN-50021",
+      "requisitionId": "REQ-2012",
+      "fullName": "Vihaan Gupta",
+      "source": "Naukri",
+      "currentStage": "Rejected",
+      "skills": [
+        "Python",
+        "Excel"
+      ],
+      "totalExperienceYears": 8,
+      "interviews": [
+        {
+          "round": "Technical Round 1",
+          "date": "2026-09-15",
+          "result": "Fail"
+        }
+      ],
+      "offer": {
+        "status": null,
+        "offeredCtcInr": null
+      },
+      "appliedOn": "2026-09-08T00:00:00Z",
+      "lastUpdated": "2026-12-15T09:51:53Z"
+    },
+    {
+      "candidateId": "CAN-50022",
+      "requisitionId": "REQ-2022",
+      "fullName": "Diya Nair",
+      "source": "Naukri",
+      "currentStage": "HR Interview",
+      "skills": [
+        "Power BI",
+        "Java",
+        "SQL"
+      ],
+      "totalExperienceYears": 5,
+      "interviews": [
+        {
+          "round": "Technical Round 1",
+          "date": "2026-10-16",
+          "result": "Pass"
+        },
+        {
+          "round": "Technical Round 2",
+          "date": "2026-10-23",
+          "result": "Pass"
+        },
+        {
+          "round": "HR Round",
+          "date": "2026-10-30",
+          "result": "Scheduled"
+        }
+      ],
+      "offer": {
+        "status": null,
+        "offeredCtcInr": null
+      },
+      "appliedOn": "2026-10-09T00:00:00Z",
+      "lastUpdated": "2026-11-13T12:30:39Z"
+    },
+    {
+      "candidateId": "CAN-50023",
+      "requisitionId": "REQ-2011",
+      "fullName": "Rohan Patel",
+      "source": "Naukri",
+      "currentStage": "Technical Interview",
+      "skills": [
+        "Azure",
+        "Databricks"
+      ],
+      "totalExperienceYears": 2,
+      "interviews": [
+        {
+          "round": "Technical Round 1",
+          "date": "2026-09-03",
+          "result": "Scheduled"
+        }
+      ],
+      "offer": {
+        "status": null,
+        "offeredCtcInr": null
+      },
+      "appliedOn": "2026-08-27T00:00:00Z",
+      "lastUpdated": "2026-11-27T07:59:58Z"
+    },
+    {
+      "candidateId": "CAN-50024",
+      "requisitionId": "REQ-2009",
+      "fullName": "Ishaan Reddy",
+      "source": "LinkedIn",
+      "currentStage": "Offer",
+      "skills": [
+        "Databricks",
+        "Selenium",
+        "SQL"
+      ],
+      "totalExperienceYears": 8,
+      "interviews": [
+        {
+          "round": "Technical Round 1",
+          "date": "2026-10-29",
+          "result": "Pass"
+        },
+        {
+          "round": "Technical Round 2",
+          "date": "2026-11-05",
+          "result": "Pass"
+        },
+        {
+          "round": "HR Round",
+          "date": "2026-11-12",
+          "result": "Pass"
+        }
+      ],
+      "offer": {
+        "status": "Extended",
+        "offeredCtcInr": 600000
+      },
+      "appliedOn": "2026-10-22T00:00:00Z",
+      "lastUpdated": "2026-10-24T08:24:54Z"
+    },
+    {
+      "candidateId": "CAN-50025",
+      "requisitionId": "REQ-2010",
+      "fullName": "Kabir Das",
+      "source": "Careers Site",
+      "currentStage": "Offer",
+      "skills": [
+        "Communication",
+        "Java",
+        "PySpark",
+        "Power BI"
+      ],
+      "totalExperienceYears": 3,
+      "interviews": [
+        {
+          "round": "Technical Round 1",
+          "date": "2026-11-23",
+          "result": "Pass"
+        },
+        {
+          "round": "Technical Round 2",
+          "date": "2026-11-30",
+          "result": "Pass"
+        },
+        {
+          "round": "HR Round",
+          "date": "2026-12-07",
+          "result": "Pass"
+        }
+      ],
+      "offer": {
+        "status": "Extended",
+        "offeredCtcInr": 3900000
+      },
+      "appliedOn": "2026-11-16T00:00:00Z",
+      "lastUpdated": "2026-11-18T07:01:00Z"
+    },
+    {
+      "candidateId": "CAN-50026",
+      "requisitionId": "REQ-2023",
+      "fullName": "Kabir Joshi",
+      "source": "Agency",
+      "currentStage": "Offer",
+      "skills": [
+        "DAX",
+        "Excel"
+      ],
+      "totalExperienceYears": 4,
+      "interviews": [
+        {
+          "round": "Technical Round 1",
+          "date": "2026-10-25",
+          "result": "Pass"
+        },
+        {
+          "round": "Technical Round 2",
+          "date": "2026-11-01",
+          "result": "Pass"
+        },
+        {
+          "round": "HR Round",
+          "date": "2026-11-08",
+          "result": "Pass"
+        }
+      ],
+      "offer": {
+        "status": "Extended",
+        "offeredCtcInr": 3800000
+      },
+      "appliedOn": "2026-10-18T00:00:00Z",
+      "lastUpdated": "2026-10-26T10:16:40Z"
+    },
+    {
+      "candidateId": "CAN-50027",
+      "requisitionId": "REQ-2001",
+      "fullName": "Dev Nair",
+      "source": "Agency",
+      "currentStage": "Applied",
+      "skills": [
+        "Excel",
+        "SQL"
+      ],
+      "totalExperienceYears": 12,
+      "interviews": [],
+      "offer": {
+        "status": null,
+        "offeredCtcInr": null
+      },
+      "appliedOn": "2026-08-22T00:00:00Z",
+      "lastUpdated": "2026-10-08T15:43:50Z"
+    },
+    {
+      "candidateId": "CAN-50028",
+      "requisitionId": "REQ-2016",
+      "fullName": "Aditya Joshi",
+      "source": "LinkedIn",
+      "currentStage": "Applied",
+      "skills": [
+        "Communication",
+        "AWS"
+      ],
+      "totalExperienceYears": 10,
+      "interviews": [],
+      "offer": {
+        "status": null,
+        "offeredCtcInr": null
+      },
+      "appliedOn": "2026-08-11T00:00:00Z",
+      "lastUpdated": "2026-09-29T03:18:25Z"
+    },
+    {
+      "candidateId": "CAN-50029",
+      "requisitionId": "REQ-2003",
+      "fullName": "Kunal Nair",
+      "source": "Careers Site",
+      "currentStage": "Screening",
+      "skills": [
+        "Java",
+        "Excel"
+      ],
+      "totalExperienceYears": 5,
+      "interviews": [],
+      "offer": {
+        "status": null,
+        "offeredCtcInr": null
+      },
+      "appliedOn": "2026-10-19T00:00:00Z",
+      "lastUpdated": "2026-10-23T16:55:46Z"
+    },
+    {
+      "candidateId": "CAN-50030",
+      "requisitionId": "REQ-2020",
+      "fullName": "Arjun Reddy",
+      "source": "Referral",
+      "currentStage": "Offer",
+      "skills": [
+        "SQL",
+        "Java",
+        "AWS"
+      ],
+      "totalExperienceYears": 10,
+      "interviews": [
+        {
+          "round": "Technical Round 1",
+          "date": "2026-11-05",
+          "result": "Pass"
+        },
+        {
+          "round": "Technical Round 2",
+          "date": "2026-11-12",
+          "result": "Pass"
+        },
+        {
+          "round": "HR Round",
+          "date": "2026-11-19",
+          "result": "Pass"
+        }
+      ],
+      "offer": {
+        "status": "Extended",
+        "offeredCtcInr": 1500000
+      },
+      "appliedOn": "2026-10-29T00:00:00Z",
+      "lastUpdated": "2026-11-24T06:17:09Z"
+    },
+    {
+      "candidateId": "CAN-50031",
+      "requisitionId": "REQ-2022",
+      "fullName": "Aditya Reddy",
+      "source": "Careers Site",
+      "currentStage": "Hired",
+      "skills": [
+        "Java",
+        "Stakeholder Management",
+        "Python",
+        "C#",
+        "Microsoft Fabric"
+      ],
+      "totalExperienceYears": 5,
+      "interviews": [
+        {
+          "round": "Technical Round 1",
+          "date": "2026-10-10",
+          "result": "Pass"
+        },
+        {
+          "round": "Technical Round 2",
+          "date": "2026-10-17",
+          "result": "Pass"
+        },
+        {
+          "round": "HR Round",
+          "date": "2026-10-24",
+          "result": "Pass"
+        }
+      ],
+      "offer": {
+        "status": "Accepted",
+        "offeredCtcInr": 2400000
+      },
+      "appliedOn": "2026-10-03T00:00:00Z",
+      "lastUpdated": "2026-10-11T12:03:17Z"
+    },
+    {
+      "candidateId": "CAN-50032",
+      "requisitionId": "REQ-2016",
+      "fullName": "Kunal Reddy",
+      "source": "Careers Site",
+      "currentStage": "Screening",
+      "skills": [
+        "AWS",
+        "Microsoft Fabric",
+        "Python"
+      ],
+      "totalExperienceYears": 2,
+      "interviews": [],
+      "offer": {
+        "status": null,
+        "offeredCtcInr": null
+      },
+      "appliedOn": "2026-08-03T00:00:00Z",
+      "lastUpdated": "2026-08-30T16:33:33Z"
+    },
+    {
+      "candidateId": "CAN-50033",
+      "requisitionId": "REQ-2024",
+      "fullName": "Kavya Joshi",
+      "source": "Referral",
+      "currentStage": "Screening",
+      "skills": [
+        "Communication",
+        "Azure"
+      ],
+      "totalExperienceYears": 4,
+      "interviews": [],
+      "offer": {
+        "status": null,
+        "offeredCtcInr": null
+      },
+      "appliedOn": "2026-11-14T00:00:00Z",
+      "lastUpdated": "2026-12-08T08:04:53Z"
+    },
+    {
+      "candidateId": "CAN-50034",
+      "requisitionId": "REQ-2016",
+      "fullName": "Kunal Gupta",
+      "source": "Referral",
+      "currentStage": "Applied",
+      "skills": [
+        "Databricks",
+        "Azure",
+        "AWS"
+      ],
+      "totalExperienceYears": 6,
+      "interviews": [],
+      "offer": {
+        "status": null,
+        "offeredCtcInr": null
+      },
+      "appliedOn": "2026-08-15T00:00:00Z",
+      "lastUpdated": "2026-09-07T15:28:42Z"
+    },
+    {
+      "candidateId": "CAN-50035",
+      "requisitionId": "REQ-2011",
+      "fullName": "Ananya Menon",
+      "source": "LinkedIn",
+      "currentStage": "Technical Interview",
+      "skills": [
+        "Power BI",
+        "Azure",
+        "Python",
+        "Databricks"
+      ],
+      "totalExperienceYears": 8,
+      "interviews": [
+        {
+          "round": "Technical Round 1",
+          "date": "2026-08-17",
+          "result": "Scheduled"
+        }
+      ],
+      "offer": {
+        "status": null,
+        "offeredCtcInr": null
+      },
+      "appliedOn": "2026-08-10T00:00:00Z",
+      "lastUpdated": "2026-12-02T13:45:44Z"
+    },
+    {
+      "candidateId": "CAN-50036",
+      "requisitionId": "REQ-2003",
+      "fullName": "Vihaan Sharma",
+      "source": "LinkedIn",
+      "currentStage": "Rejected",
+      "skills": [
+        "Excel",
+        "PySpark",
+        "Microsoft Fabric",
+        "Power BI"
+      ],
+      "totalExperienceYears": 8,
+      "interviews": [
+        {
+          "round": "Technical Round 1",
+          "date": "2026-10-29",
+          "result": "Pass"
+        },
+        {
+          "round": "Technical Round 2",
+          "date": "2026-11-05",
+          "result": "Fail"
+        }
+      ],
+      "offer": {
+        "status": null,
+        "offeredCtcInr": null
+      },
+      "appliedOn": "2026-10-22T00:00:00Z",
+      "lastUpdated": "2026-12-10T18:37:48Z"
+    },
+    {
+      "candidateId": "CAN-50037",
+      "requisitionId": "REQ-2011",
+      "fullName": "Sneha Joshi",
+      "source": "Naukri",
+      "currentStage": "Hired",
+      "skills": [
+        "SQL",
+        "Communication"
+      ],
+      "totalExperienceYears": 8,
+      "interviews": [
+        {
+          "round": "Technical Round 1",
+          "date": "2026-08-23",
+          "result": "Pass"
+        },
+        {
+          "round": "Technical Round 2",
+          "date": "2026-08-30",
+          "result": "Pass"
+        },
+        {
+          "round": "HR Round",
+          "date": "2026-09-06",
+          "result": "Pass"
+        }
+      ],
+      "offer": {
+        "status": "Accepted",
+        "offeredCtcInr": 3100000
+      },
+      "appliedOn": "2026-08-16T00:00:00Z",
+      "lastUpdated": "2026-11-11T17:09:42Z"
+    },
+    {
+      "candidateId": "CAN-50038",
+      "requisitionId": "REQ-2020",
+      "fullName": "Diya Joshi",
+      "source": "Naukri",
+      "currentStage": "Applied",
+      "skills": [
+        "Java",
+        "Databricks",
+        "Azure"
+      ],
+      "totalExperienceYears": 5,
+      "interviews": [],
+      "offer": {
+        "status": null,
+        "offeredCtcInr": null
+      },
+      "appliedOn": "2026-11-02T00:00:00Z",
+      "lastUpdated": "2026-11-16T14:55:45Z"
+    },
+    {
+      "candidateId": "CAN-50039",
+      "requisitionId": "REQ-2009",
+      "fullName": "Sanya Reddy",
+      "source": "Careers Site",
+      "currentStage": "Hired",
+      "skills": [
+        "Python",
+        "PySpark",
+        "Excel",
+        "DAX",
+        "AWS"
+      ],
+      "totalExperienceYears": 4,
+      "interviews": [
+        {
+          "round": "Technical Round 1",
+          "date": "2026-11-05",
+          "result": "Pass"
+        },
+        {
+          "round": "Technical Round 2",
+          "date": "2026-11-12",
+          "result": "Pass"
+        },
+        {
+          "round": "HR Round",
+          "date": "2026-11-19",
+          "result": "Pass"
+        }
+      ],
+      "offer": {
+        "status": "Accepted",
+        "offeredCtcInr": 3100000
+      },
+      "appliedOn": "2026-10-29T00:00:00Z",
+      "lastUpdated": "2026-12-16T18:29:37Z"
+    },
+    {
+      "candidateId": "CAN-50040",
+      "requisitionId": "REQ-2016",
+      "fullName": "Riya Iyer",
+      "source": "Agency",
+      "currentStage": "Screening",
+      "skills": [
+        "Microsoft Fabric",
+        "Python",
+        "PySpark"
+      ],
+      "totalExperienceYears": 6,
+      "interviews": [],
+      "offer": {
+        "status": null,
+        "offeredCtcInr": null
+      },
+      "appliedOn": "2026-08-20T00:00:00Z",
+      "lastUpdated": "2026-12-06T02:33:39Z"
+    }
+  ],
+  "next": "https://dataanalyticsandbi-dotcom.github.io/arcveda-mock-api/v2/candidates/page_3.json"
+}

@@ -1,0 +1,159 @@
+{
+  "page": 1,
+  "pageSize": 10,
+  "totalPages": 3,
+  "totalRecords": 25,
+  "data": [
+    {
+      "requisitionId": "REQ-2001",
+      "title": "QA Engineer",
+      "department": {
+        "deptId": 60,
+        "name": "Quality Assurance"
+      },
+      "location": "Hyderabad",
+      "grade": "G5",
+      "openings": 1,
+      "status": "Open",
+      "hiringManagerEmpId": 1024,
+      "openedOn": "2026-08-20",
+      "lastUpdated": "2026-12-11T07:59:20Z"
+    },
+    {
+      "requisitionId": "REQ-2002",
+      "title": "HR Business Partner",
+      "department": {
+        "deptId": 10,
+        "name": "Human Resources"
+      },
+      "location": "Hyderabad",
+      "grade": "G4",
+      "openings": 2,
+      "status": "Open",
+      "hiringManagerEmpId": 1005,
+      "openedOn": "2026-11-25",
+      "lastUpdated": "2026-12-01T00:11:46Z"
+    },
+    {
+      "requisitionId": "REQ-2003",
+      "title": "Financial Analyst",
+      "department": {
+        "deptId": 20,
+        "name": "Finance"
+      },
+      "location": "Bengaluru",
+      "grade": "G5",
+      "openings": 1,
+      "status": "Open",
+      "hiringManagerEmpId": 1037,
+      "openedOn": "2026-10-10",
+      "lastUpdated": "2026-12-06T00:24:37Z"
+    },
+    {
+      "requisitionId": "REQ-2004",
+      "title": "Pre-Sales Consultant",
+      "department": {
+        "deptId": 70,
+        "name": "Sales & Pre-Sales"
+      },
+      "location": "Gurugram",
+      "grade": "G2",
+      "openings": 1,
+      "status": "Cancelled",
+      "hiringManagerEmpId": 1027,
+      "openedOn": "2026-08-07",
+      "lastUpdated": "2026-09-04T04:16:38Z"
+    },
+    {
+      "requisitionId": "REQ-2005",
+      "title": "Financial Analyst",
+      "department": {
+        "deptId": 20,
+        "name": "Finance"
+      },
+      "location": "Hyderabad",
+      "grade": "G5",
+      "openings": 3,
+      "status": "Open",
+      "hiringManagerEmpId": 1041,
+      "openedOn": "2026-10-13",
+      "lastUpdated": "2026-10-31T09:46:16Z"
+    },
+    {
+      "requisitionId": "REQ-2006",
+      "title": "QA Engineer",
+      "department": {
+        "deptId": 60,
+        "name": "Quality Assurance"
+      },
+      "location": "Gurugram",
+      "grade": "G1",
+      "openings": 3,
+      "status": "Open",
+      "hiringManagerEmpId": 1014,
+      "openedOn": "2026-08-13",
+      "lastUpdated": "2026-11-17T13:27:33Z"
+    },
+    {
+      "requisitionId": "REQ-2007",
+      "title": "Account Manager",
+      "department": {
+        "deptId": 70,
+        "name": "Sales & Pre-Sales"
+      },
+      "location": "Chennai",
+      "grade": "G3",
+      "openings": 1,
+      "status": "Open",
+      "hiringManagerEmpId": 1051,
+      "openedOn": "2026-11-08",
+      "lastUpdated": "2026-11-16T21:26:36Z"
+    },
+    {
+      "requisitionId": "REQ-2008",
+      "title": "DevOps Engineer",
+      "department": {
+        "deptId": 40,
+        "name": "Cloud Engineering"
+      },
+      "location": "Chennai",
+      "grade": "G4",
+      "openings": 1,
+      "status": "On Hold",
+      "hiringManagerEmpId": 1039,
+      "openedOn": "2026-08-11",
+      "lastUpdated": "2026-08-25T09:08:26Z"
+    },
+    {
+      "requisitionId": "REQ-2009",
+      "title": "Accounts Executive",
+      "department": {
+        "deptId": 20,
+        "name": "Finance"
+      },
+      "location": "Bengaluru",
+      "grade": "G4",
+      "openings": 2,
+      "status": "Open",
+      "hiringManagerEmpId": 1003,
+      "openedOn": "2026-10-05",
+      "lastUpdated": "2026-12-09T01:03:20Z"
+    },
+    {
+      "requisitionId": "REQ-2010",
+      "title": "Accounts Executive",
+      "department": {
+        "deptId": 20,
+        "name": "Finance"
+      },
+      "location": "Chennai",
+      "grade": "G3",
+      "openings": 3,
+      "status": "On Hold",
+      "hiringManagerEmpId": 1032,
+      "openedOn": "2026-11-06",
+      "lastUpdated": "2026-12-04T07:37:36Z"
+    }
+  ],
+  "next": "https://dataanalyticsandbi-dotcom.github.io/arcveda-mock-api/v2/requisitions/page_2.json"
+}

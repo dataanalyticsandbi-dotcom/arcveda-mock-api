@@ -1,0 +1,568 @@
+{
+  "page": 1,
+  "pageSize": 20,
+  "totalPages": 4,
+  "totalRecords": 70,
+  "data": [
+    {
+      "candidateId": "CAN-50001",
+      "requisitionId": "REQ-2008",
+      "fullName": "Dev Menon",
+      "source": "Naukri",
+      "currentStage": "Rejected",
+      "skills": [
+        "Azure",
+        "Communication",
+        "SQL",
+        "Stakeholder Management",
+        "Power BI"
+      ],
+      "totalExperienceYears": 10,
+      "interviews": [
+        {
+          "round": "Technical Round 1",
+          "date": "2026-09-07",
+          "result": "Fail"
+        }
+      ],
+      "offer": {
+        "status": null,
+        "offeredCtcInr": null
+      },
+      "appliedOn": "2026-08-31T00:00:00Z",
+      "lastUpdated": "2026-10-20T11:50:24Z"
+    },
+    {
+      "candidateId": "CAN-50002",
+      "requisitionId": "REQ-2007",
+      "fullName": "Nisha Sharma",
+      "source": "Naukri",
+      "currentStage": "Offer",
+      "skills": [
+        "Microsoft Fabric",
+        "Java"
+      ],
+      "totalExperienceYears": 4,
+      "interviews": [
+        {
+          "round": "Technical Round 1",
+          "date": "2026-12-08",
+          "result": "Pass"
+        },
+        {
+          "round": "Technical Round 2",
+          "date": "2026-12-15",
+          "result": "Pass"
+        },
+        {
+          "round": "HR Round",
+          "date": "2026-12-22",
+          "result": "Pass"
+        }
+      ],
+      "offer": {
+        "status": "Extended",
+        "offeredCtcInr": 2800000
+      },
+      "appliedOn": "2026-12-01T00:00:00Z",
+      "lastUpdated": "2026-12-09T08:44:46Z"
+    },
+    {
+      "candidateId": "CAN-50003",
+      "requisitionId": "REQ-2007",
+      "fullName": "Nisha Sharma",
+      "source": "LinkedIn",
+      "currentStage": "Offer",
+      "skills": [
+        "Stakeholder Management",
+        "Communication",
+        "AWS",
+        "Microsoft Fabric",
+        "Java"
+      ],
+      "totalExperienceYears": 3,
+      "interviews": [
+        {
+          "round": "Technical Round 1",
+          "date": "2026-12-01",
+          "result": "Pass"
+        },
+        {
+          "round": "Technical Round 2",
+          "date": "2026-12-08",
+          "result": "Pass"
+        },
+        {
+          "round": "HR Round",
+          "date": "2026-12-15",
+          "result": "Pass"
+        }
+      ],
+      "offer": {
+        "status": "Extended",
+        "offeredCtcInr": 3600000
+      },
+      "appliedOn": "2026-11-24T00:00:00Z",
+      "lastUpdated": "2026-12-04T16:46:46Z"
+    },
+    {
+      "candidateId": "CAN-50004",
+      "requisitionId": "REQ-2021",
+      "fullName": "Kunal Gupta",
+      "source": "LinkedIn",
+      "currentStage": "Applied",
+      "skills": [
+        "PySpark",
+        "AWS",
+        "SQL"
+      ],
+      "totalExperienceYears": 3,
+      "interviews": [],
+      "offer": {
+        "status": null,
+        "offeredCtcInr": null
+      },
+      "appliedOn": "2026-08-31T00:00:00Z",
+      "lastUpdated": "2026-11-29T12:42:22Z"
+    },
+    {
+      "candidateId": "CAN-50005",
+      "requisitionId": "REQ-2021",
+      "fullName": "Kabir Joshi",
+      "source": "Agency",
+      "currentStage": "Offer",
+      "skills": [
+        "SQL",
+        "AWS",
+        "Stakeholder Management"
+      ],
+      "totalExperienceYears": 2,
+      "interviews": [
+        {
+          "round": "Technical Round 1",
+          "date": "2026-09-01",
+          "result": "Pass"
+        },
+        {
+          "round": "Technical Round 2",
+          "date": "2026-09-08",
+          "result": "Pass"
+        },
+        {
+          "round": "HR Round",
+          "date": "2026-09-15",
+          "result": "Pass"
+        }
+      ],
+      "offer": {
+        "status": "Extended",
+        "offeredCtcInr": 2800000
+      },
+      "appliedOn": "2026-08-25T00:00:00Z",
+      "lastUpdated": "2026-12-05T10:02:43Z"
+    },
+    {
+      "candidateId": "CAN-50006",
+      "requisitionId": "REQ-2024",
+      "fullName": "Aarav Reddy",
+      "source": "Naukri",
+      "currentStage": "Technical Interview",
+      "skills": [
+        "C#",
+        "Microsoft Fabric",
+        "Stakeholder Management",
+        "Selenium"
+      ],
+      "totalExperienceYears": 6,
+      "interviews": [
+        {
+          "round": "Technical Round 1",
+          "date": "2026-11-09",
+          "result": "Scheduled"
+        }
+      ],
+      "offer": {
+        "status": null,
+        "offeredCtcInr": null
+      },
+      "appliedOn": "2026-11-02T00:00:00Z",
+      "lastUpdated": "2026-11-14T18:10:54Z"
+    },
+    {
+      "candidateId": "CAN-50007",
+      "requisitionId": "REQ-2018",
+      "fullName": "Nisha Nair",
+      "source": "Agency",
+      "currentStage": "Rejected",
+      "skills": [
+        "DAX",
+        "C#",
+        "PySpark",
+        "AWS",
+        "Stakeholder Management"
+      ],
+      "totalExperienceYears": 12,
+      "interviews": [
+        {
+          "round": "Technical Round 1",
+          "date": "2026-10-11",
+          "result": "Fail"
+        }
+      ],
+      "offer": {
+        "status": null,
+        "offeredCtcInr": null
+      },
+      "appliedOn": "2026-10-04T00:00:00Z",
+      "lastUpdated": "2026-11-22T17:39:38Z"
+    },
+    {
+      "candidateId": "CAN-50008",
+      "requisitionId": "REQ-2001",
+      "fullName": "Meera Iyer",
+      "source": "Careers Site",
+      "currentStage": "Hired",
+      "skills": [
+        "C#",
+        "SQL"
+      ],
+      "totalExperienceYears": 6,
+      "interviews": [
+        {
+          "round": "Technical Round 1",
+          "date": "2026-09-11",
+          "result": "Pass"
+        },
+        {
+          "round": "Technical Round 2",
+          "date": "2026-09-18",
+          "result": "Pass"
+        },
+        {
+          "round": "HR Round",
+          "date": "2026-09-25",
+          "result": "Pass"
+        }
+      ],
+      "offer": {
+        "status": "Accepted",
+        "offeredCtcInr": 1500000
+      },
+      "appliedOn": "2026-09-04T00:00:00Z",
+      "lastUpdated": "2026-12-13T19:40:48Z"
+    },
+    {
+      "candidateId": "CAN-50009",
+      "requisitionId": "REQ-2017",
+      "fullName": "Diya Menon",
+      "source": "Naukri",
+      "currentStage": "Technical Interview",
+      "skills": [
+        "SQL",
+        "Stakeholder Management",
+        "Python",
+        "C#"
+      ],
+      "totalExperienceYears": 10,
+      "interviews": [
+        {
+          "round": "Technical Round 1",
+          "date": "2026-11-12",
+          "result": "Scheduled"
+        }
+      ],
+      "offer": {
+        "status": null,
+        "offeredCtcInr": null
+      },
+      "appliedOn": "2026-11-05T00:00:00Z",
+      "lastUpdated": "2026-12-02T10:27:43Z"
+    },
+    {
+      "candidateId": "CAN-50010",
+      "requisitionId": "REQ-2001",
+      "fullName": "Arjun Das",
+      "source": "Agency",
+      "currentStage": "Rejected",
+      "skills": [
+        "Communication",
+        "Power BI",
+        "Java"
+      ],
+      "totalExperienceYears": 12,
+      "interviews": [
+        {
+          "round": "Technical Round 1",
+          "date": "2026-09-21",
+          "result": "Fail"
+        }
+      ],
+      "offer": {
+        "status": null,
+        "offeredCtcInr": null
+      },
+      "appliedOn": "2026-09-14T00:00:00Z",
+      "lastUpdated": "2026-11-04T22:38:42Z"
+    },
+    {
+      "candidateId": "CAN-50011",
+      "requisitionId": "REQ-2016",
+      "fullName": "Vihaan Joshi",
+      "source": "Naukri",
+      "currentStage": "Rejected",
+      "skills": [
+        "PySpark",
+        "Databricks",
+        "Python",
+        "DAX",
+        "Java"
+      ],
+      "totalExperienceYears": 6,
+      "interviews": [
+        {
+          "round": "Technical Round 1",
+          "date": "2026-08-26",
+          "result": "Pass"
+        },
+        {
+          "round": "Technical Round 2",
+          "date": "2026-09-02",
+          "result": "Pass"
+        },
+        {
+          "round": "HR Round",
+          "date": "2026-09-09",
+          "result": "Fail"
+        }
+      ],
+      "offer": {
+        "status": null,
+        "offeredCtcInr": null
+      },
+      "appliedOn": "2026-08-19T00:00:00Z",
+      "lastUpdated": "2026-09-02T06:05:21Z"
+    },
+    {
+      "candidateId": "CAN-50012",
+      "requisitionId": "REQ-2022",
+      "fullName": "Tara Sharma",
+      "source": "Naukri",
+      "currentStage": "Technical Interview",
+      "skills": [
+        "PySpark",
+        "Power BI",
+        "AWS",
+        "Java"
+      ],
+      "totalExperienceYears": 4,
+      "interviews": [
+        {
+          "round": "Technical Round 1",
+          "date": "2026-10-14",
+          "result": "Scheduled"
+        }
+      ],
+      "offer": {
+        "status": null,
+        "offeredCtcInr": null
+      },
+      "appliedOn": "2026-10-07T00:00:00Z",
+      "lastUpdated": "2026-10-16T07:19:41Z"
+    },
+    {
+      "candidateId": "CAN-50013",
+      "requisitionId": "REQ-2013",
+      "fullName": "Meera Gupta",
+      "source": "Agency",
+      "currentStage": "Screening",
+      "skills": [
+        "Azure",
+        "Databricks",
+        "Microsoft Fabric",
+        "AWS",
+        "Communication"
+      ],
+      "totalExperienceYears": 2,
+      "interviews": [],
+      "offer": {
+        "status": null,
+        "offeredCtcInr": null
+      },
+      "appliedOn": "2026-08-24T00:00:00Z",
+      "lastUpdated": "2026-11-03T05:27:44Z"
+    },
+    {
+      "candidateId": "CAN-50014",
+      "requisitionId": "REQ-2001",
+      "fullName": "Aarav Gupta",
+      "source": "Referral",
+      "currentStage": "HR Interview",
+      "skills": [
+        "C#",
+        "Python",
+        "DAX",
+        "Microsoft Fabric"
+      ],
+      "totalExperienceYears": 2,
+      "interviews": [
+        {
+          "round": "Technical Round 1",
+          "date": "2026-09-07",
+          "result": "Pass"
+        },
+        {
+          "round": "Technical Round 2",
+          "date": "2026-09-14",
+          "result": "Pass"
+        },
+        {
+          "round": "HR Round",
+          "date": "2026-09-21",
+          "result": "Scheduled"
+        }
+      ],
+      "offer": {
+        "status": null,
+        "offeredCtcInr": null
+      },
+      "appliedOn": "2026-08-31T00:00:00Z",
+      "lastUpdated": "2026-09-16T11:45:14Z"
+    },
+    {
+      "candidateId": "CAN-50015",
+      "requisitionId": "REQ-2009",
+      "fullName": "Kabir Gupta",
+      "source": "Referral",
+      "currentStage": "Applied",
+      "skills": [
+        "PySpark",
+        "C#",
+        "DAX",
+        "Selenium",
+        "Java"
+      ],
+      "totalExperienceYears": 6,
+      "interviews": [],
+      "offer": {
+        "status": null,
+        "offeredCtcInr": null
+      },
+      "appliedOn": "2026-10-14T00:00:00Z",
+      "lastUpdated": "2026-10-22T20:27:43Z"
+    },
+    {
+      "candidateId": "CAN-50016",
+      "requisitionId": "REQ-2009",
+      "fullName": "Ishaan Reddy",
+      "source": "LinkedIn",
+      "currentStage": "Rejected",
+      "skills": [
+        "Stakeholder Management",
+        "Power BI"
+      ],
+      "totalExperienceYears": 2,
+      "interviews": [
+        {
+          "round": "Technical Round 1",
+          "date": "2026-10-14",
+          "result": "Fail"
+        }
+      ],
+      "offer": {
+        "status": null,
+        "offeredCtcInr": null
+      },
+      "appliedOn": "2026-10-07T00:00:00Z",
+      "lastUpdated": "2026-12-05T05:09:21Z"
+    },
+    {
+      "candidateId": "CAN-50017",
+      "requisitionId": "REQ-2008",
+      "fullName": "Aarav Patel",
+      "source": "Agency",
+      "currentStage": "Screening",
+      "skills": [
+        "AWS",
+        "Power BI",
+        "Selenium",
+        "PySpark",
+        "SQL"
+      ],
+      "totalExperienceYears": 12,
+      "interviews": [],
+      "offer": {
+        "status": null,
+        "offeredCtcInr": null
+      },
+      "appliedOn": "2026-08-14T00:00:00Z",
+      "lastUpdated": "2026-09-29T11:11:35Z"
+    },
+    {
+      "candidateId": "CAN-50018",
+      "requisitionId": "REQ-2004",
+      "fullName": "Tara Reddy",
+      "source": "Agency",
+      "currentStage": "Screening",
+      "skills": [
+        "Power BI",
+        "Java",
+        "C#"
+      ],
+      "totalExperienceYears": 3,
+      "interviews": [],
+      "offer": {
+        "status": null,
+        "offeredCtcInr": null
+      },
+      "appliedOn": "2026-08-13T00:00:00Z",
+      "lastUpdated": "2026-10-04T16:43:32Z"
+    },
+    {
+      "candidateId": "CAN-50019",
+      "requisitionId": "REQ-2012",
+      "fullName": "Aarav Joshi",
+      "source": "Agency",
+      "currentStage": "Withdrawn",
+      "skills": [
+        "C#",
+        "Java",
+        "Microsoft Fabric"
+      ],
+      "totalExperienceYears": 10,
+      "interviews": [],
+      "offer": {
+        "status": null,
+        "offeredCtcInr": null
+      },
+      "appliedOn": "2026-09-07T00:00:00Z",
+      "lastUpdated": "2026-09-27T19:18:25Z"
+    },
+    {
+      "candidateId": "CAN-50020",
+      "requisitionId": "REQ-2022",
+      "fullName": "Dev Joshi",
+      "source": "Referral",
+      "currentStage": "Technical Interview",
+      "skills": [
+        "Microsoft Fabric",
+        "Azure",
+        "AWS"
+      ],
+      "totalExperienceYears": 3,
+      "interviews": [
+        {
+          "round": "Technical Round 1",
+          "date": "2026-10-27",
+          "result": "Scheduled"
+        }
+      ],
+      "offer": {
+        "status": null,
+        "offeredCtcInr": null
+      },
+      "appliedOn": "2026-10-20T00:00:00Z",
+      "lastUpdated": "2026-11-28T11:00:50Z"
+    }
+  ],
+  "next": "https://dataanalyticsandbi-dotcom.github.io/arcveda-mock-api/v2/candidates/page_2.json"
+}

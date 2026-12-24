@@ -1,0 +1,304 @@
+{
+  "page": 4,
+  "pageSize": 20,
+  "totalPages": 4,
+  "totalRecords": 70,
+  "data": [
+    {
+      "candidateId": "CAN-50061",
+      "requisitionId": "REQ-2010",
+      "fullName": "Vihaan Menon",
+      "source": "Careers Site",
+      "currentStage": "HR Interview",
+      "skills": [
+        "PySpark",
+        "Microsoft Fabric",
+        "DAX"
+      ],
+      "totalExperienceYears": 3,
+      "interviews": [
+        {
+          "round": "Technical Round 1",
+          "date": "2026-11-22",
+          "result": "Pass"
+        },
+        {
+          "round": "Technical Round 2",
+          "date": "2026-11-29",
+          "result": "Pass"
+        },
+        {
+          "round": "HR Round",
+          "date": "2026-12-06",
+          "result": "Scheduled"
+        }
+      ],
+      "offer": {
+        "status": null,
+        "offeredCtcInr": null
+      },
+      "appliedOn": "2026-11-15T00:00:00Z",
+      "lastUpdated": "2026-11-28T19:48:04Z"
+    },
+    {
+      "candidateId": "CAN-50062",
+      "requisitionId": "REQ-2019",
+      "fullName": "Sanya Joshi",
+      "source": "Agency",
+      "currentStage": "Technical Interview",
+      "skills": [
+        "Excel",
+        "Stakeholder Management",
+        "Python"
+      ],
+      "totalExperienceYears": 10,
+      "interviews": [
+        {
+          "round": "Technical Round 1",
+          "date": "2026-10-10",
+          "result": "Scheduled"
+        }
+      ],
+      "offer": {
+        "status": null,
+        "offeredCtcInr": null
+      },
+      "appliedOn": "2026-10-03T00:00:00Z",
+      "lastUpdated": "2026-10-06T18:16:12Z"
+    },
+    {
+      "candidateId": "CAN-50063",
+      "requisitionId": "REQ-2004",
+      "fullName": "Nisha Rao",
+      "source": "Referral",
+      "currentStage": "Technical Interview",
+      "skills": [
+        "Python",
+        "SQL",
+        "Microsoft Fabric"
+      ],
+      "totalExperienceYears": 4,
+      "interviews": [
+        {
+          "round": "Technical Round 1",
+          "date": "2026-08-15",
+          "result": "Scheduled"
+        }
+      ],
+      "offer": {
+        "status": null,
+        "offeredCtcInr": null
+      },
+      "appliedOn": "2026-08-08T00:00:00Z",
+      "lastUpdated": "2026-08-22T18:04:07Z"
+    },
+    {
+      "candidateId": "CAN-50064",
+      "requisitionId": "REQ-2012",
+      "fullName": "Vihaan Rao",
+      "source": "LinkedIn",
+      "currentStage": "Rejected",
+      "skills": [
+        "Microsoft Fabric",
+        "SQL",
+        "Azure",
+        "Stakeholder Management"
+      ],
+      "totalExperienceYears": 3,
+      "interviews": [
+        {
+          "round": "Technical Round 1",
+          "date": "2026-09-30",
+          "result": "Pass"
+        },
+        {
+          "round": "Technical Round 2",
+          "date": "2026-10-07",
+          "result": "Fail"
+        }
+      ],
+      "offer": {
+        "status": null,
+        "offeredCtcInr": null
+      },
+      "appliedOn": "2026-09-23T00:00:00Z",
+      "lastUpdated": "2026-09-27T10:54:55Z"
+    },
+    {
+      "candidateId": "CAN-50065",
+      "requisitionId": "REQ-2007",
+      "fullName": "Rohan Rao",
+      "source": "Referral",
+      "currentStage": "Applied",
+      "skills": [
+        "Excel",
+        "Azure",
+        "PySpark",
+        "Selenium",
+        "Power BI"
+      ],
+      "totalExperienceYears": 2,
+      "interviews": [],
+      "offer": {
+        "status": null,
+        "offeredCtcInr": null
+      },
+      "appliedOn": "2026-11-17T00:00:00Z",
+      "lastUpdated": "2026-11-27T00:59:14Z"
+    },
+    {
+      "candidateId": "CAN-50066",
+      "requisitionId": "REQ-2002",
+      "fullName": "Ananya Gupta",
+      "source": "Agency",
+      "currentStage": "HR Interview",
+      "skills": [
+        "Excel",
+        "C#",
+        "Python"
+      ],
+      "totalExperienceYears": 3,
+      "interviews": [
+        {
+          "round": "Technical Round 1",
+          "date": "2026-12-18",
+          "result": "Pass"
+        },
+        {
+          "round": "Technical Round 2",
+          "date": "2026-12-25",
+          "result": "Pass"
+        },
+        {
+          "round": "HR Round",
+          "date": "2027-01-01",
+          "result": "Scheduled"
+        }
+      ],
+      "offer": {
+        "status": null,
+        "offeredCtcInr": null
+      },
+      "appliedOn": "2026-12-11T00:00:00Z",
+      "lastUpdated": "2026-12-15T23:51:34Z"
+    },
+    {
+      "candidateId": "CAN-50067",
+      "requisitionId": "REQ-2023",
+      "fullName": "Tara Gupta",
+      "source": "LinkedIn",
+      "currentStage": "Technical Interview",
+      "skills": [
+        "Communication",
+        "Selenium",
+        "Azure",
+        "Databricks"
+      ],
+      "totalExperienceYears": 8,
+      "interviews": [
+        {
+          "round": "Technical Round 1",
+          "date": "2026-10-17",
+          "result": "Scheduled"
+        }
+      ],
+      "offer": {
+        "status": null,
+        "offeredCtcInr": null
+      },
+      "appliedOn": "2026-10-10T00:00:00Z",
+      "lastUpdated": "2026-10-11T22:26:23Z"
+    },
+    {
+      "candidateId": "CAN-50068",
+      "requisitionId": "REQ-2025",
+      "fullName": "Rohan Rao",
+      "source": "Careers Site",
+      "currentStage": "Offer",
+      "skills": [
+        "Databricks",
+        "Python",
+        "DAX"
+      ],
+      "totalExperienceYears": 8,
+      "interviews": [
+        {
+          "round": "Technical Round 1",
+          "date": "2026-12-14",
+          "result": "Pass"
+        },
+        {
+          "round": "Technical Round 2",
+          "date": "2026-12-21",
+          "result": "Pass"
+        },
+        {
+          "round": "HR Round",
+          "date": "2026-12-28",
+          "result": "Pass"
+        }
+      ],
+      "offer": {
+        "status": "Extended",
+        "offeredCtcInr": 3100000
+      },
+      "appliedOn": "2026-12-07T00:00:00Z",
+      "lastUpdated": "2026-12-14T04:17:42Z"
+    },
+    {
+      "candidateId": "CAN-50069",
+      "requisitionId": "REQ-2012",
+      "fullName": "Sneha Iyer",
+      "source": "Careers Site",
+      "currentStage": "Hired",
+      "skills": [
+        "Selenium",
+        "AWS"
+      ],
+      "totalExperienceYears": 6,
+      "interviews": [
+        {
+          "round": "Technical Round 1",
+          "date": "2026-09-28",
+          "result": "Pass"
+        },
+        {
+          "round": "Technical Round 2",
+          "date": "2026-10-05",
+          "result": "Pass"
+        },
+        {
+          "round": "HR Round",
+          "date": "2026-10-12",
+          "result": "Pass"
+        }
+      ],
+      "offer": {
+        "status": "Accepted",
+        "offeredCtcInr": 900000
+      },
+      "appliedOn": "2026-09-21T00:00:00Z",
+      "lastUpdated": "2026-12-01T17:54:52Z"
+    },
+    {
+      "candidateId": "CAN-50070",
+      "requisitionId": "REQ-2017",
+      "fullName": "Aditya Iyer",
+      "source": "LinkedIn",
+      "currentStage": "Applied",
+      "skills": [
+        "Databricks",
+        "Java"
+      ],
+      "totalExperienceYears": 4,
+      "interviews": [],
+      "offer": {
+        "status": null,
+        "offeredCtcInr": null
+      },
+      "appliedOn": "2026-10-24T00:00:00Z",
+      "lastUpdated": "2026-11-22T10:48:52Z"
+    }
+  ],
+  "next": null
+}
